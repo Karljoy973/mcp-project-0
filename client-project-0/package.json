@@ -1,0 +1,27 @@
+{
+  "name": "project-0",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc ",
+    "start": "node ./build/src/index.js C:\\Users\\Karlj\\ai-stuff\\getting-started\\server\\project-0\\build\\index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.61.0",
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "dotenv": "^17.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
